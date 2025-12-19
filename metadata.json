@@ -1,0 +1,7 @@
+{
+  "name": "APLIKASI SIDANG SKRIPSI - Academic Defense Simulator V. 1.0",
+  "description": "An AI-powered academic assistant that analyzes thesis documents to simulate defense questions and conduct mock defense sessions tailored to the study level (Skripsi, Tesis, Disertasi).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
